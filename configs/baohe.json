@@ -1,5 +1,5 @@
 {
-  "spider": "https://gitee.com/jxshengjianping/tvbox-config-yd/raw/master/spider/baohe_jar_32ea26a5.jar;md5;32ea26a5c9a6ec0a4b38cbdb9dacf701",
+  "spider": "https://gitee.com/jxshengjianping/cangku-yd/raw/master/spider/baohe_jar_32ea26a5.jar;md5;32ea26a5c9a6ec0a4b38cbdb9dacf701",
   "wallpaper": "https://tuapi.eees.cc/api.php?category=fengjing&type=302",
   "logo": "https://img.fy6b.com/2024/07/15/161bacbec4079.png",
   "warningText": "\u58f0\u660e\uff1a\u8d44\u6e90\u6765\u81ea\u7f51\u7edc\uff0c\u65e0\u76c8\u5229\uff0c\u6240\u6709\u5185\u5bb9\u4ec5\u4f9b\u5b66\u4e60\u6d4b\u8bd5\u4f7f\u7528\uff0c\u8bf7\u52ff\u7528\u4e8e\u8fdd\u6cd5\u53ca\u5546\u4e1a\u7528\u9014\uff0c\u8bf7\u52ff\u4ed8\u8d39\u8d2d\u4e70\uff0c\u6d4b\u8bd5\u4e4b\u540e\u8bf7\u81ea\u884c\u5220\u9664]",
@@ -7,9 +7,9 @@
     {
       "name": "\u5efa\u5e73",
       "type": 0,
-      "url": "https://gitee.com/jxshengjianping/tvbox-config-yd/raw/master/assets/sjpzbywl.txt",
+      "url": "https://gitee.com/jxshengjianping/cangku-yd/raw/master/assets/sjpzbywl.txt",
       "epg": "https://epg.erw.cc/api/diyp/?ch={name}&date={date}",
-      "logo": "https://gitee.com/jxshengjianping/tvbox-config-yd/raw/master/assets/icons/{name}.png",
+      "logo": "https://gitee.com/jxshengjianping/cangku-yd/raw/master/assets/icons/{name}.png",
       "timeout": 5
     }
   ],

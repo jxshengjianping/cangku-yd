@@ -1,15 +1,15 @@
 {
-    "wallpaper": "https://gitee.com/jxshengjianping/tvbox-config-yd/raw/master/spider/og_wallpaper.jpg",
-    "logo": "https://gitee.com/jxshengjianping/tvbox-config-yd/raw/master/spider/og_logo.gif",
-    "spider": "https://gitee.com/jxshengjianping/tvbox-config-yd/raw/master/spider/og_jar_94cc7730.jar;md5;94cc7730ebec586a25a1179bc4b2754b",
+    "wallpaper": "https://gitee.com/jxshengjianping/cangku-yd/raw/master/spider/og_wallpaper.jpg",
+    "logo": "https://gitee.com/jxshengjianping/cangku-yd/raw/master/spider/og_logo.gif",
+    "spider": "https://gitee.com/jxshengjianping/cangku-yd/raw/master/spider/og_jar_94cc7730.jar;md5;94cc7730ebec586a25a1179bc4b2754b",
     "warningText": "an\u88c5\ud83c\udd71na\u63d0\u793a:\n\ud83d\udce2\u63a5\u53e3\u8f6f\u4ef6\u6c38\u8fdc\u514d\u8d39 \n\ud83d\udce2\u957f\u671f\u7ef4\u62a4\u5207\u52ff\u8d29\u5356",
     "lives": [
    {
       "name":"\u5efa\u5e73",
       "type":0,
-      "url":"https://gitee.com/jxshengjianping/tvbox-config-yd/raw/master/assets/sjpzbywl.txt",
+      "url":"https://gitee.com/jxshengjianping/cangku-yd/raw/master/assets/sjpzbywl.txt",
       "epg":"https://epg.erw.cc/api/diyp/?ch={name}&date={date}",
-      "logo":"https://gitee.com/jxshengjianping/tvbox-config-yd/raw/master/assets/icons/{name}.png",
+      "logo":"https://gitee.com/jxshengjianping/cangku-yd/raw/master/assets/icons/{name}.png",
       "timeout":5
       }
     ],
@@ -27,14 +27,14 @@
             "type": 3,
             "api": "csp_Notice",
             "searchable": 1,
-            "jar": "https://gitee.com/jxshengjianping/tvbox-config-yd/raw/master/spider/og_jar_012f0474.jar;md5;012f04743a137a0f4622262ba1007f25",
+            "jar": "https://gitee.com/jxshengjianping/cangku-yd/raw/master/spider/og_jar_012f0474.jar;md5;012f04743a137a0f4622262ba1007f25",
             "ext": "http://jar.yy.xn--dkw.xn--6qq986b3xl/m/\u516c\u544a?b=an\u88c5\ud83c\udd71na"
         },
         {
             "key": "config",
             "name": "\ud83d\udc32\u6b4c\u914d\u7f6e\uff5c\u4e2d\u5fc3",
             "type": 3,
-            "jar": "https://gitee.com/jxshengjianping/tvbox-config-yd/raw/master/spider/og_jar_dd19c67b.jar;md5;dd19c67b72b708f567d94500d7d9ab4e",
+            "jar": "https://gitee.com/jxshengjianping/cangku-yd/raw/master/spider/og_jar_dd19c67b.jar;md5;dd19c67b72b708f567d94500d7d9ab4e",
             "api": "csp_Config",
             "searchable": 0
         },
@@ -57,7 +57,7 @@
             "changeable": "0",
             "api": "csp_Duopan",
             "filterable": 1,
-            "jar": "https://gitee.com/jxshengjianping/tvbox-config-yd/raw/master/spider/og_jar_d29b7750.jar;md5;d29b7750dc6fc68cfbd5d40b1503d9d0",
+            "jar": "https://gitee.com/jxshengjianping/cangku-yd/raw/master/spider/og_jar_d29b7750.jar;md5;d29b7750dc6fc68cfbd5d40b1503d9d0",
             "ext": {
                 "site_urls": [
                     "https://woog.nxog.fun",
@@ -78,7 +78,7 @@
             "changeable": "0",
             "api": "csp_Duopan",
             "filterable": 1,
-            "jar": "https://gitee.com/jxshengjianping/tvbox-config-yd/raw/master/spider/og_jar_dd19c67b.jar;md5;dd19c67b72b708f567d94500d7d9ab4e",
+            "jar": "https://gitee.com/jxshengjianping/cangku-yd/raw/master/spider/og_jar_dd19c67b.jar;md5;dd19c67b72b708f567d94500d7d9ab4e",
             "ext": {
                 "site_urls": [
                     "https://ogkk.nxog.fun",
@@ -114,7 +114,7 @@
             "name": "\ud83d\udca1\u8350\u7247\uff5c\u5f71\u89c6",
             "api": "csp_Jianpian",
             "type": 3,
-            "ext": "https://gitee.com/jxshengjianping/tvbox-config-yd/raw/master/assets/og_ext_6.json"
+            "ext": "https://gitee.com/jxshengjianping/cangku-yd/raw/master/assets/og_ext_6.json"
         },
         {
             "key": "\u79fb\u52a8",
@@ -224,7 +224,7 @@
             "type": 3,
             "api": "csp_Nmvod",
             "playerType": 2,
-            "jar": "https://gitee.com/jxshengjianping/tvbox-config-yd/raw/master/spider/og_jar_939ffbc2.jar;md5;939ffbc2941a28ca533f2653fa4b449e",
+            "jar": "https://gitee.com/jxshengjianping/cangku-yd/raw/master/spider/og_jar_939ffbc2.jar;md5;939ffbc2941a28ca533f2653fa4b449e",
             "ext": "7lj763gg402i7942503g839jg74h8h88highi40799jh6i6k454419l0l5184k0g549h0kg2i01i838i2h42g891lgg1"
         },
         {
@@ -756,7 +756,7 @@
                 "type": "list",
                 "ratio": 1.433
             },
-            "ext": "https://gitee.com/jxshengjianping/tvbox-config-yd/raw/master/assets/og_ext_13.json"
+            "ext": "https://gitee.com/jxshengjianping/cangku-yd/raw/master/assets/og_ext_13.json"
         },
         {
             "key": "\u5938\u514b\u4e91\u76d8",
@@ -770,7 +770,7 @@
                 "type": "list",
                 "ratio": 1.433
             },
-            "ext": "https://gitee.com/jxshengjianping/tvbox-config-yd/raw/master/assets/og_ext_14.json"
+            "ext": "https://gitee.com/jxshengjianping/cangku-yd/raw/master/assets/og_ext_14.json"
         },
         {
             "key": "UC",
@@ -784,7 +784,7 @@
                 "type": "list",
                 "ratio": 1.433
             },
-            "ext": "https://gitee.com/jxshengjianping/tvbox-config-yd/raw/master/assets/og_ext_15.json"
+            "ext": "https://gitee.com/jxshengjianping/cangku-yd/raw/master/assets/og_ext_15.json"
         },
         {
             "key": "\u767e\u5ea6\u4e91\u76d8",
@@ -803,9 +803,9 @@
             "key": "\u517b\u751f\u5802",
             "name": "\ud83e\uddff\u517b\u751f\uff5c\u77e5\u8bc6",
             "type": 3,
-            "jar": "https://gitee.com/jxshengjianping/tvbox-config-yd/raw/master/spider/og_jar_4d860d06.jar;md5;4d860d06ec233dbcb891b76055f099d5",
+            "jar": "https://gitee.com/jxshengjianping/cangku-yd/raw/master/spider/og_jar_4d860d06.jar;md5;4d860d06ec233dbcb891b76055f099d5",
             "api": "csp_XBPQ",
-            "ext": "https://gitee.com/jxshengjianping/tvbox-config-yd/raw/master/assets/og_ext_17.json",
+            "ext": "https://gitee.com/jxshengjianping/cangku-yd/raw/master/assets/og_ext_17.json",
             "style": {
                 "type": "rect",
                 "ratio": 1.597
@@ -819,22 +819,22 @@
             "searchable": 1,
             "quickSearch": 1,
             "filterable": 1,
-            "ext": "https://gitee.com/jxshengjianping/tvbox-config-yd/raw/master/assets/og_ext_18.json"
+            "ext": "https://gitee.com/jxshengjianping/cangku-yd/raw/master/assets/og_ext_18.json"
         },
         {
             "key": "\u519c\u6c11",
             "name": "\ud83e\uddff\u519c\u6c11\uff5c\u5f71\u89c6",
             "type": 3,
             "api": "csp_XBPQ",
-            "jar": "https://gitee.com/jxshengjianping/tvbox-config-yd/raw/master/spider/og_jar_4d860d06.jar;md5;4d860d06ec233dbcb891b76055f099d5",
-            "ext": "https://gitee.com/jxshengjianping/tvbox-config-yd/raw/master/assets/og_ext_19.json"
+            "jar": "https://gitee.com/jxshengjianping/cangku-yd/raw/master/spider/og_jar_4d860d06.jar;md5;4d860d06ec233dbcb891b76055f099d5",
+            "ext": "https://gitee.com/jxshengjianping/cangku-yd/raw/master/assets/og_ext_19.json"
         },
         {
             "key": "\u6c38\u4e50",
             "name": "\ud83e\uddff\u6c38\u4e50\uff5c\u5f71\u89c6",
             "type": 3,
             "api": "csp_XBPQ",
-            "jar": "https://gitee.com/jxshengjianping/tvbox-config-yd/raw/master/spider/og_jar_4d860d06.jar;md5;4d860d06ec233dbcb891b76055f099d5",
+            "jar": "https://gitee.com/jxshengjianping/cangku-yd/raw/master/spider/og_jar_4d860d06.jar;md5;4d860d06ec233dbcb891b76055f099d5",
             "ext": {
                 "\u526f\u6807\u9898": "\u6b27\u6b4c\u4e13\u5c5e",
                 "\u8bf7\u6c42\u5934": "User-Agent$MOBILE_UA",
@@ -847,15 +847,15 @@
             "name": "\ud83e\uddff\u97e9\u56fd\uff5c\u5f71\u89c6",
             "type": 3,
             "api": "csp_XBPQ",
-            "jar": "https://gitee.com/jxshengjianping/tvbox-config-yd/raw/master/spider/og_jar_4d860d06.jar;md5;4d860d06ec233dbcb891b76055f099d5",
-            "ext": "https://gitee.com/jxshengjianping/tvbox-config-yd/raw/master/assets/og_ext_20.json"
+            "jar": "https://gitee.com/jxshengjianping/cangku-yd/raw/master/spider/og_jar_4d860d06.jar;md5;4d860d06ec233dbcb891b76055f099d5",
+            "ext": "https://gitee.com/jxshengjianping/cangku-yd/raw/master/assets/og_ext_20.json"
         },
         {
             "key": "\u5c0f\u9e2d",
             "name": "\ud83e\uddff\u5c0f\u9e2d\uff5c\u5f71\u89c6",
             "type": 3,
             "api": "csp_XBPQ",
-            "jar": "https://gitee.com/jxshengjianping/tvbox-config-yd/raw/master/spider/og_jar_4d860d06.jar;md5;4d860d06ec233dbcb891b76055f099d5",
+            "jar": "https://gitee.com/jxshengjianping/cangku-yd/raw/master/spider/og_jar_4d860d06.jar;md5;4d860d06ec233dbcb891b76055f099d5",
             "ext": {
                 "\u526f\u6807\u9898": "\u6b27\u6b4c\u4e13\u5c5e",
                 "\u8bf7\u6c42\u5934": "User-Agent$MOBILE_UA",
@@ -868,7 +868,7 @@
             "name": "\ud83e\uddff\u8001\u738b\uff5c\u5f71\u89c6",
             "type": 3,
             "api": "csp_XBPQ",
-            "jar": "https://gitee.com/jxshengjianping/tvbox-config-yd/raw/master/spider/og_jar_4d860d06.jar;md5;4d860d06ec233dbcb891b76055f099d5",
+            "jar": "https://gitee.com/jxshengjianping/cangku-yd/raw/master/spider/og_jar_4d860d06.jar;md5;4d860d06ec233dbcb891b76055f099d5",
             "ext": {
                 "\u526f\u6807\u9898": "\u6b27\u6b4c\u4e13\u5c5e",
                 "\u8bf7\u6c42\u5934": "User-Agent$MOBILE_UA",
@@ -881,7 +881,7 @@
             "name": "\ud83e\uddff\u5feb\u5feb\uff5c\u5f71\u89c6",
             "type": 3,
             "api": "csp_XBPQ",
-            "jar": "https://gitee.com/jxshengjianping/tvbox-config-yd/raw/master/spider/og_jar_4d860d06.jar;md5;4d860d06ec233dbcb891b76055f099d5",
+            "jar": "https://gitee.com/jxshengjianping/cangku-yd/raw/master/spider/og_jar_4d860d06.jar;md5;4d860d06ec233dbcb891b76055f099d5",
             "ext": {
                 "\u526f\u6807\u9898": "\u6b27\u6b4c\u4e13\u5c5e",
                 "\u8bf7\u6c42\u5934": "User-Agent$MOBILE_UA",
@@ -1376,7 +1376,7 @@
             "api": "csp_Market",
             "searchable": 0,
             "changeable": 0,
-            "ext": "https://gitee.com/jxshengjianping/tvbox-config-yd/raw/master/assets/og_ext_21.json"
+            "ext": "https://gitee.com/jxshengjianping/cangku-yd/raw/master/assets/og_ext_21.json"
         },
         {
             "key": "\u8c46\u74e33",

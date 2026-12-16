@@ -66,9 +66,9 @@
     {
       "name": "\u5efa\u5e73",
       "type": 0,
-      "url": "https://gitee.com/jxshengjianping/tvbox-config-yd/raw/master/assets/sjpzbywl.txt",
+      "url": "https://gitee.com/jxshengjianping/cangku-yd/raw/master/assets/sjpzbywl.txt",
       "epg": "https://epg.erw.cc/api/diyp/?ch={name}&date={date}",
-      "logo": "https://gitee.com/jxshengjianping/tvbox-config-yd/raw/master/assets/icons/{name}.png",
+      "logo": "https://gitee.com/jxshengjianping/cangku-yd/raw/master/assets/icons/{name}.png",
       "timeout": 5
     }
   ],
@@ -789,6 +789,6 @@
       "type": 3
     }
   ],
-  "spider": "https://gitee.com/jxshengjianping/tvbox-config-yd/raw/master/spider/feimao_jar_5385def0.jar;md5;5385def0705ac4c16cb7b5d4ea5b28ac",
+  "spider": "https://gitee.com/jxshengjianping/cangku-yd/raw/master/spider/feimao_jar_5385def0.jar;md5;5385def0705ac4c16cb7b5d4ea5b28ac",
   "wallpaper": "https://\u6df1\u8272\u58c1\u7eb8.xxooo.cf/"
 }
