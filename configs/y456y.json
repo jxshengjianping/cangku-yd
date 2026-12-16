@@ -6,7 +6,7 @@
   "sites": [
     {
       "key": "Douban",
-      "name": "🌕️┆豆瓣┆新片",
+      "name": "\ud83c\udf15\ufe0f\u2506\u8c46\u74e3\u2506\u65b0\u7247",
       "type": 3,
       "api": "csp_PianDan",
       "searchable": 1,
@@ -22,13 +22,13 @@
     },
     {
       "key": "FishConfig",
-      "name": "🍼┆设置┆中心",
+      "name": "\ud83c\udf7c\u2506\u8bbe\u7f6e\u2506\u4e2d\u5fc3",
       "type": 3,
       "api": "csp_FishConfig"
     },
     {
       "key": "Local",
-      "name": "📁┆文件┆浏览",
+      "name": "\ud83d\udcc1\u2506\u6587\u4ef6\u2506\u6d4f\u89c8",
       "type": 3,
       "api": "csp_Local",
       "searchable": 0,
@@ -41,14 +41,14 @@
     },
     {
       "key": "ALLLive",
-      "name": "🌟┆星河┆共影",
+      "name": "\ud83c\udf1f\u2506\u661f\u6cb3\u2506\u5171\u5f71",
       "type": 3,
       "api": "csp_ALLLive",
       "searchable": 1
     },
     {
       "key": "HonHon",
-      "name": "🍅┆红红┆短剧",
+      "name": "\ud83c\udf45\u2506\u7ea2\u7ea2\u2506\u77ed\u5267",
       "type": 3,
       "api": "csp_HonHon",
       "searchable": 1,
@@ -62,7 +62,7 @@
     },
     {
       "key": "bili",
-      "name": "🎨┆笔触┆琉璃",
+      "name": "\ud83c\udfa8\u2506\u7b14\u89e6\u2506\u7409\u7483",
       "type": 3,
       "api": "csp_Bili",
       "searchable": 1,
@@ -73,7 +73,7 @@
     },
     {
       "key": "FishPs",
-      "name": "🐟┆鱼鱼┆盘搜",
+      "name": "\ud83d\udc1f\u2506\u9c7c\u9c7c\u2506\u76d8\u641c",
       "type": 3,
       "api": "csp_FishPs",
       "searchable": 1,
@@ -81,7 +81,7 @@
     },
     {
       "key": "Wogg",
-      "name": "👽️┆玩偶┆4K",
+      "name": "\ud83d\udc7d\ufe0f\u2506\u73a9\u5076\u25064K",
       "type": 3,
       "api": "csp_Wogg",
       "searchable": 1,
@@ -99,7 +99,7 @@
     },
     {
       "key": "FishMuou",
-      "name": "🪵┆木偶┆4K",
+      "name": "\ud83e\udeb5\u2506\u6728\u5076\u25064K",
       "type": 3,
       "api": "csp_FishCloud",
       "searchable": 1,
@@ -113,7 +113,7 @@
     },
     {
       "key": "bl",
-      "name": "🤪┆摆烂┆4K",
+      "name": "\ud83e\udd2a\u2506\u6446\u70c2\u25064K",
       "type": 3,
       "api": "csp_App88",
       "searchable": 1,
@@ -123,7 +123,7 @@
     },
     {
       "key": "jz",
-      "name": "🍵┆煮雪┆4K",
+      "name": "\ud83c\udf75\u2506\u716e\u96ea\u25064K",
       "type": 3,
       "api": "csp_App88",
       "searchable": 1,
@@ -133,7 +133,7 @@
     },
     {
       "key": "hy",
-      "name": "🌼┆棠梨┆4K",
+      "name": "\ud83c\udf3c\u2506\u68e0\u68a8\u25064K",
       "type": 3,
       "api": "csp_App88",
       "searchable": 1,
@@ -143,7 +143,7 @@
     },
     {
       "key": "KaiFan",
-      "name": "🍚┆开饭┆4K",
+      "name": "\ud83c\udf5a\u2506\u5f00\u996d\u25064K",
       "type": 3,
       "api": "csp_KaiFan",
       "searchable": 1,
@@ -153,7 +153,7 @@
     },
     {
       "key": "XieHui",
-      "name": "🫖┆歇会┆4K",
+      "name": "\ud83e\uded6\u2506\u6b47\u4f1a\u25064K",
       "type": 3,
       "api": "csp_XieHui",
       "searchable": 1,
@@ -163,7 +163,7 @@
     },
     {
       "key": "shangtou",
-      "name": "🫠┆上头┆4K",
+      "name": "\ud83e\udee0\u2506\u4e0a\u5934\u25064K",
       "type": 3,
       "api": "csp_ShangTou",
       "searchable": 1,
@@ -173,7 +173,7 @@
     },
     {
       "key": "FaDai",
-      "name": "😶┆发呆┆4K",
+      "name": "\ud83d\ude36\u2506\u53d1\u5446\u25064K",
       "type": 3,
       "api": "csp_FaDai",
       "searchable": 1,
@@ -183,7 +183,7 @@
     },
     {
       "key": "HuangYou",
-      "name": "🚶┆晃悠┆4K",
+      "name": "\ud83d\udeb6\u2506\u6643\u60a0\u25064K",
       "type": 3,
       "api": "csp_HuangYou",
       "searchable": 1,
@@ -193,7 +193,7 @@
     },
     {
       "key": "SuiYuan",
-      "name": "🍂┆随缘┆4K",
+      "name": "\ud83c\udf42\u2506\u968f\u7f18\u25064K",
       "type": 3,
       "api": "csp_SuiYuan",
       "searchable": 1,
@@ -203,7 +203,7 @@
     },
     {
       "key": "TangPing",
-      "name": "🛋️┆躺平┆4K",
+      "name": "\ud83d\udecb\ufe0f\u2506\u8eba\u5e73\u25064K",
       "type": 3,
       "api": "csp_TangPing",
       "searchable": 1,
@@ -213,7 +213,7 @@
     },
     {
       "key": "LaiChuang",
-      "name": "🛏️┆赖床┆4K",
+      "name": "\ud83d\udecf\ufe0f\u2506\u8d56\u5e8a\u25064K",
       "type": 3,
       "api": "csp_LaiChuang",
       "searchable": 1,
@@ -223,7 +223,7 @@
     },
     {
       "key": "bandeng",
-      "name": "🪑┆板凳┆4K",
+      "name": "\ud83e\ude91\u2506\u677f\u51f3\u25064K",
       "type": 3,
       "api": "csp_BanDeng",
       "searchable": 1,
@@ -233,7 +233,7 @@
     },
     {
       "key": "xiaozuo",
-      "name": "🍃┆等风┆4K",
+      "name": "\ud83c\udf43\u2506\u7b49\u98ce\u25064K",
       "type": 3,
       "api": "csp_DengFeng",
       "searchable": 1,
@@ -243,7 +243,7 @@
     },
     {
       "key": "KanJu",
-      "name": "🎬┆流映┆4K",
+      "name": "\ud83c\udfac\u2506\u6d41\u6620\u25064K",
       "type": 3,
       "api": "csp_KanJu",
       "searchable": 1,
@@ -256,8 +256,8 @@
       }
     },
     {
-      "key": "夜猫",
-      "name": "🦉┆夜猫┆4K",
+      "key": "\u591c\u732b",
+      "name": "\ud83e\udd89\u2506\u591c\u732b\u25064K",
       "type": 3,
       "api": "csp_App88",
       "searchable": 1,
@@ -267,8 +267,8 @@
       "ext": "AR/RtwIvqcmx6ZGW8sbi7eFkPpUl48Y1f1lgZfeNDxJrNKwGVF/fADYHz0psPEF7KvDaccyt60bwK9lzVNUIhPUxyKFOo7u9iPyZxUTbxyAZ"
     },
     {
-      "key": "拼图",
-      "name": "🧩┆拼图┆4K",
+      "key": "\u62fc\u56fe",
+      "name": "\ud83e\udde9\u2506\u62fc\u56fe\u25064K",
       "type": 3,
       "api": "csp_NiuLai",
       "searchable": 1,
@@ -278,8 +278,8 @@
       "ext": "Ad2ohQzN3yKRQEHDYDkK1JK8CL3Se9zIBI5Q4VBRKeR6pIWjoaXOktd6l4RWPQi46M/xcnQCEN8R1PIqXGBDZPds5tolkQ4pUoWAaOKxXmPk"
     },
     {
-      "key": "嗑剧",
-      "name": "🍿┆嗑剧┆4K",
+      "key": "\u55d1\u5267",
+      "name": "\ud83c\udf7f\u2506\u55d1\u5267\u25064K",
       "type": 3,
       "api": "csp_NiuLai",
       "searchable": 1,
@@ -288,8 +288,8 @@
       "ext": "Ab6RU4ow2BTC3y169gXHkoGyOzagKI89ksf5hxcm0/J5a7/pusSapfK8Oy6MtmlqAq8DsECmgbQ377MzwhHsU61D51ptVLqXXNu87y1TOl17"
     },
     {
-      "key": "凝光",
-      "name": "✨┆凝光┆4K",
+      "key": "\u51dd\u5149",
+      "name": "\u2728\u2506\u51dd\u5149\u25064K",
       "type": 3,
       "api": "csp_NiuLai",
       "searchable": 1,
@@ -298,8 +298,8 @@
       "ext": "AbHckdJkP3IQGfQAetQhutxB3VjOrW67VMoOo8mAdc9grkAgbVv7bUgWbHKHHabksz8nJklfQrFKo56OYXkhQ936PGDo/33ZU4cnkGGALgUlbfxoJoT/TJ/KZwRlYHiajg=="
     },
     {
-      "key": "素笺",
-      "name": "📜┆素笺┆4K",
+      "key": "\u7d20\u7b3a",
+      "name": "\ud83d\udcdc\u2506\u7d20\u7b3a\u25064K",
       "type": 3,
       "api": "csp_NiuLai",
       "searchable": 1,
@@ -308,15 +308,15 @@
       "ext": "Aaf7w5/rzYE9yZfGXQS8eAKVq3W9pLaxvlvi6ZGZLpR8O3YSm7sXFS22QD04sh5rKbTiwymnUVmJuU564xlueIWO8sp8Q1lhlLJThJy5Yert"
     },
     {
-      "key": "长泽",
-      "name": "🏞️┆长泽┆4K",
+      "key": "\u957f\u6cfd",
+      "name": "\ud83c\udfde\ufe0f\u2506\u957f\u6cfd\u25064K",
       "type": 3,
       "api": "csp_App88",
       "ext": "AbUqYzi9KxmcqEBrph2PStNUDPxq/XlzxDHJ/Ho29gXr8NgMOEJGFKBsrdYb5xNb+w+Xaj3203DI9YWo5wBv6zGULMNZneW1yESyfC1/S1BM"
     },
     {
-      "key": "云岫",
-      "name": "⛰️┆云岫┆4K",
+      "key": "\u4e91\u5cab",
+      "name": "\u26f0\ufe0f\u2506\u4e91\u5cab\u25064K",
       "type": 3,
       "api": "csp_NiuLai",
       "searchable": 1,
@@ -326,7 +326,7 @@
     },
     {
       "key": "fishhxq",
-      "name": "💃┆韩圈┆影视",
+      "name": "\ud83d\udc83\u2506\u97e9\u5708\u2506\u5f71\u89c6",
       "type": 3,
       "api": "csp_FishHxq",
       "searchable": 1,
@@ -334,7 +334,7 @@
     },
     {
       "key": "Kan360",
-      "name": "🫐┆三六┆影视",
+      "name": "\ud83e\uded0\u2506\u4e09\u516d\u2506\u5f71\u89c6",
       "type": 3,
       "api": "csp_Kan360",
       "searchable": 1,
@@ -348,7 +348,7 @@
     },
     {
       "key": "Rebo",
-      "name": "🍓┆热播┆APP",
+      "name": "\ud83c\udf53\u2506\u70ed\u64ad\u2506APP",
       "type": 3,
       "api": "csp_AppRJ",
       "searchable": 1,
@@ -359,8 +359,8 @@
       }
     },
     {
-      "key": "竹隐",
-      "name": "🎋┆竹隐┆APP",
+      "key": "\u7af9\u9690",
+      "name": "\ud83c\udf8b\u2506\u7af9\u9690\u2506APP",
       "type": 3,
       "api": "csp_NiuLai",
       "searchable": 1,
@@ -369,8 +369,8 @@
       "ext": "ASOaI+0HH0pDfWQ9VwPhMaOaO+WarJ6umTa/qwrJ+cbO4qRPAyjfTVh51M3iYZq/nEN+givTp7FLvjhWgQh8WCdjm82k8bbHm80C9j41tlvo"
     },
     {
-      "key": "玉阶",
-      "name": "🏛️┆玉阶┆APP",
+      "key": "\u7389\u9636",
+      "name": "\ud83c\udfdb\ufe0f\u2506\u7389\u9636\u2506APP",
       "type": 3,
       "api": "csp_NiuLai",
       "searchable": 1,
@@ -379,8 +379,8 @@
       "ext": "AR1skS0Mq97cRrUjisQHhwxFfgXFonkw2eX4zfToon+DcScGRXGViBnNIsG5DYOtYkAp0CTia3vGvMluKl75/eMH49CGi2ZWYJa1wyldHjNH"
     },
     {
-      "key": "香篆",
-      "name": "🪔┆香篆┆APP",
+      "key": "\u9999\u7bc6",
+      "name": "\ud83e\ude94\u2506\u9999\u7bc6\u2506APP",
       "type": 3,
       "api": "csp_NiuLai",
       "searchable": 1,
@@ -389,57 +389,57 @@
       "ext": "AYVQFckfgSMV740pmmoXzEeC6ljk5SNI/vhWnsIgCUWttSOCyil7DK8MLbeYpwWSgUvM0jcGIDuwi43iiO0FSFX1ofrxXH3IU944OtJbNlpMo9hvLoJTJ2RQVjWu3HU58w=="
     },
     {
-      "key": "兰芷",
-      "name": "🌷┆兰芷┆APP",
+      "key": "\u5170\u82b7",
+      "name": "\ud83c\udf37\u2506\u5170\u82b7\u2506APP",
       "api": "csp_AppUn",
       "type": 3,
       "ext": "AZd2zeWnJd10mMjpA2gpKlWDq7ggxf6XDxDuTaoinynvJ3eEi1bZPxC2qgkkAiACxISnMdRC37ODaT/tTEd9foyUox+SNWIsGzujicg5VFm7"
     },
     {
-      "key": "疏影",
-      "name": "🌺┆疏影┆APP",
+      "key": "\u758f\u5f71",
+      "name": "\ud83c\udf3a\u2506\u758f\u5f71\u2506APP",
       "api": "csp_AppUn",
       "type": 3,
       "ext": "AcWh+ygRkvJAOf11TNsY/RqlWx9GJlpo3j4tzpUl+u3fVki/utnqUPm2SGUaMOiuwO9ab8dc4NOr/Kone+3t4Pvvqo19sUMAcLVWyXq8gKIr"
     },
     {
-      "key": "枕霜",
-      "name": "❄️┆枕霜┆APP",
+      "key": "\u6795\u971c",
+      "name": "\u2744\ufe0f\u2506\u6795\u971c\u2506APP",
       "api": "csp_AppUn",
       "type": 3,
       "ext": "Ae6vu7b7i5h70Oy94HyVp82ZDRF6HrMNdCYNTQ442xkG4kY88mkG1x34awtkrrUdk56x2qehUzy3YCLubZhewqD5a5lQeSsfcnYh8z8+qVVL"
     },
     {
-      "key": "观澜",
-      "name": "🌊┆观澜┆APP",
+      "key": "\u89c2\u6f9c",
+      "name": "\ud83c\udf0a\u2506\u89c2\u6f9c\u2506APP",
       "api": "csp_AppUn",
       "type": 3,
       "ext": "AVV1qWzQBjKvN7CKup9rpdodlSeTxhlrSJPwshkidi4LdlbDt81YkaxBlOnImlhpaCXFZ3rlaVHkoA57wMFZIEUb0eGUhm8upw9Vw/Qq5sdr"
     },
     {
-      "key": "孟葭",
-      "name": "🌿┆孟葭┆APP",
+      "key": "\u5b5f\u846d",
+      "name": "\ud83c\udf3f\u2506\u5b5f\u846d\u2506APP",
       "api": "csp_AppUn",
       "type": 3,
       "ext": "AUGjHXVq+vxRJ+qgE4Hsi3sV94g5u8cFfUgjY4diiOxY3cUhBhbqUlPOKbfo6yzjh2BrmyNZGnV3r5j/VfAvnDP1bmLlrwPQ1H2o6cF9VjrH"
     },
     {
-      "key": "南枝",
-      "name": "🌳┆南枝┆APP",
+      "key": "\u5357\u679d",
+      "name": "\ud83c\udf33\u2506\u5357\u679d\u2506APP",
       "api": "csp_AppUn",
       "type": 3,
       "ext": "AUj9LzI2v0nALIaWIMvrw0mqpqAfYqjLEaEdBg2Kpjpynjba5tcMRsocodhKWXuxaxWXNQhmHVm/5ch0t87+Ck3kUcf8gS3HStDFKx/zWH77"
     },
     {
-      "key": "沐辞",
-      "name": "💧┆沐辞┆APP",
+      "key": "\u6c90\u8f9e",
+      "name": "\ud83d\udca7\u2506\u6c90\u8f9e\u2506APP",
       "api": "csp_AppUn",
       "type": 3,
       "ext": "AYdXH70UMM8plqsXPmZuN9zEJQV/2vpn2nM5OAeVwvV966SO86n0qc/65IvyNOY7I8FscuN2i4tnXSoa2eVVhCbvIzsK+OAWQcMwpKHy1zZg"
     },
     {
       "key": "Libvio",
-      "name": "📺┆立播┆4K",
+      "name": "\ud83d\udcfa\u2506\u7acb\u64ad\u25064K",
       "type": 3,
       "api": "csp_Libvio",
       "searchable": 1,
@@ -455,7 +455,7 @@
     },
     {
       "key": "KZN",
-      "name": "😋┆指南┆4K",
+      "name": "\ud83d\ude0b\u2506\u6307\u5357\u25064K",
       "type": 3,
       "api": "csp_KZN",
       "searchable": 1,
@@ -463,7 +463,7 @@
     },
     {
       "key": "SeedHub",
-      "name": "🌱┆Seed┆4K",
+      "name": "\ud83c\udf31\u2506Seed\u25064K",
       "type": 3,
       "api": "csp_SeedHub",
       "searchable": 1,
@@ -477,7 +477,7 @@
     },
     {
       "key": "PanWebShare123",
-      "name": "😎┆123┆4K",
+      "name": "\ud83d\ude0e\u2506123\u25064K",
       "type": 3,
       "api": "csp_PanWebShare123",
       "searchable": 1,
@@ -498,7 +498,7 @@
     },
     {
       "key": "PanWebShareGuangYa",
-      "name": "😉┆光鸭┆4K",
+      "name": "\ud83d\ude09\u2506\u5149\u9e2d\u25064K",
       "type": 3,
       "api": "csp_PanWebShareGuangYa",
       "searchable": 1,
@@ -518,7 +518,7 @@
     },
     {
       "key": "Yidong4K",
-      "name": "📶┆移动┆4K",
+      "name": "\ud83d\udcf6\u2506\u79fb\u52a8\u25064K",
       "type": 3,
       "api": "csp_Yidong4K",
       "searchable": 1,
@@ -528,7 +528,7 @@
     },
     {
       "key": "WoNiu",
-      "name": "🐌┆蜗牛┆4K",
+      "name": "\ud83d\udc0c\u2506\u8717\u725b\u25064K",
       "type": 3,
       "api": "csp_WoNiu",
       "searchable": 1,
@@ -539,7 +539,7 @@
     },
     {
       "key": "Qiwei",
-      "name": "🌈┆七味┆4K",
+      "name": "\ud83c\udf08\u2506\u4e03\u5473\u25064K",
       "type": 3,
       "api": "csp_Qiwei",
       "searchable": 1,
@@ -558,7 +558,7 @@
     },
     {
       "key": "gying",
-      "name": "👀┆观影┆4K",
+      "name": "\ud83d\udc40\u2506\u89c2\u5f71\u25064K",
       "type": 3,
       "api": "csp_Gying",
       "searchable": 1,
@@ -567,20 +567,20 @@
       "ext": {
         "cookie": "",
         "site": [
-          "https://www.教父.com",
-          "https://www.星际穿越.com",
-          "https://www.楚门的世界.com",
-          "https://www.泰坦尼克号.com",
-          "https://www.盗梦空间.com",
-          "https://www.肖申克的救赎.com",
-          "https://www.阿甘正传.com",
-          "https://www.黑客帝国.com"
+          "https://www.\u6559\u7236.com",
+          "https://www.\u661f\u9645\u7a7f\u8d8a.com",
+          "https://www.\u695a\u95e8\u7684\u4e16\u754c.com",
+          "https://www.\u6cf0\u5766\u5c3c\u514b\u53f7.com",
+          "https://www.\u76d7\u68a6\u7a7a\u95f4.com",
+          "https://www.\u8096\u7533\u514b\u7684\u6551\u8d4e.com",
+          "https://www.\u963f\u7518\u6b63\u4f20.com",
+          "https://www.\u9ed1\u5ba2\u5e1d\u56fd.com"
         ]
       }
     },
     {
       "key": "FishDuoduo",
-      "name": "🍀┆多多┆4K",
+      "name": "\ud83c\udf40\u2506\u591a\u591a\u25064K",
       "type": 3,
       "api": "csp_FishCloud",
       "searchable": 1,
@@ -594,7 +594,7 @@
     },
     {
       "key": "Fishhuajuan",
-      "name": "🌸┆花卷┆4K",
+      "name": "\ud83c\udf38\u2506\u82b1\u5377\u25064K",
       "type": 3,
       "api": "csp_FishCloud",
       "searchable": 1,
@@ -607,7 +607,7 @@
     },
     {
       "key": "FishHuban",
-      "name": "🐅┆虎斑┆4K",
+      "name": "\ud83d\udc05\u2506\u864e\u6591\u25064K",
       "type": 3,
       "api": "csp_FishCloud",
       "searchable": 1,
@@ -620,7 +620,7 @@
     },
     {
       "key": "Fishshayang",
-      "name": "🤭┆傻样┆4K",
+      "name": "\ud83e\udd2d\u2506\u50bb\u6837\u25064K",
       "type": 3,
       "api": "csp_FishCloud",
       "searchable": 1,
@@ -633,7 +633,7 @@
     },
     {
       "key": "Fishgege",
-      "name": "💫┆八零┆4K",
+      "name": "\ud83d\udcab\u2506\u516b\u96f6\u25064K",
       "type": 3,
       "api": "csp_FishCloud",
       "searchable": 1,
@@ -647,7 +647,7 @@
     },
     {
       "key": "ShuangXing",
-      "name": "🌟┆双星┆4K",
+      "name": "\ud83c\udf1f\u2506\u53cc\u661f\u25064K",
       "type": 3,
       "api": "csp_ShuangXing",
       "searchable": 1,
@@ -660,7 +660,7 @@
     },
     {
       "key": "DianYingYunJi",
-      "name": "☁️┆云集┆4K",
+      "name": "\u2601\ufe0f\u2506\u4e91\u96c6\u25064K",
       "type": 3,
       "api": "csp_DianYingYunJi",
       "searchable": 1,
@@ -668,7 +668,7 @@
     },
     {
       "key": "VideoX",
-      "name": "📺┆小北┆云视",
+      "name": "\ud83d\udcfa\u2506\u5c0f\u5317\u2506\u4e91\u89c6",
       "type": 3,
       "api": "csp_VideoX",
       "searchable": 1,
@@ -677,7 +677,7 @@
     },
     {
       "key": "Wwys",
-      "name": "🍙┆糯米┆影视",
+      "name": "\ud83c\udf59\u2506\u7cef\u7c73\u2506\u5f71\u89c6",
       "type": 3,
       "api": "csp_Wwys",
       "searchable": 1,
@@ -687,7 +687,7 @@
     },
     {
       "key": "CZ",
-      "name": "🏭┆厂长┆影视",
+      "name": "\ud83c\udfed\u2506\u5382\u957f\u2506\u5f71\u89c6",
       "type": 3,
       "api": "csp_CZ",
       "searchable": 1,
@@ -709,7 +709,7 @@
     },
     {
       "key": "wencai",
-      "name": "✏️┆文才┆影视",
+      "name": "\u270f\ufe0f\u2506\u6587\u624d\u2506\u5f71\u89c6",
       "type": 3,
       "api": "csp_WenCai",
       "searchable": 1,
@@ -717,14 +717,14 @@
     },
     {
       "key": "Guazi",
-      "name": "🍉┆瓜子┆影视",
+      "name": "\ud83c\udf49\u2506\u74dc\u5b50\u2506\u5f71\u89c6",
       "type": 3,
       "api": "csp_Guazi",
       "searchable": 1
     },
     {
       "key": "TvDy",
-      "name": "👼┆天堂┆影视",
+      "name": "\ud83d\udc7c\u2506\u5929\u5802\u2506\u5f71\u89c6",
       "type": 3,
       "api": "csp_TvDy",
       "searchable": 1,
@@ -732,7 +732,7 @@
     },
     {
       "key": "SaoHuo",
-      "name": "🌶️┆骚火┆影视",
+      "name": "\ud83c\udf36\ufe0f\u2506\u9a9a\u706b\u2506\u5f71\u89c6",
       "type": 3,
       "api": "csp_SaoHuo",
       "searchable": 1,
@@ -742,7 +742,7 @@
     },
     {
       "key": "Duboku",
-      "name": "🎯┆独播┆影视",
+      "name": "\ud83c\udfaf\u2506\u72ec\u64ad\u2506\u5f71\u89c6",
       "type": 3,
       "api": "csp_Duboku",
       "searchable": 1,
@@ -751,7 +751,7 @@
     },
     {
       "key": "DJHub",
-      "name": "🎭┆短剧┆聚合",
+      "name": "\ud83c\udfad\u2506\u77ed\u5267\u2506\u805a\u5408",
       "type": 3,
       "api": "csp_DJHub",
       "searchable": 1,
@@ -762,7 +762,7 @@
     },
     {
       "key": "AppGhg_ghg",
-      "name": "🪁┆纸鸢┆动漫",
+      "name": "\ud83e\ude81\u2506\u7eb8\u9e22\u2506\u52a8\u6f2b",
       "type": 3,
       "api": "csp_AppGhg",
       "searchable": 1,
@@ -772,7 +772,7 @@
     },
     {
       "key": "dadun",
-      "name": "😴┆打盹┆动漫",
+      "name": "\ud83d\ude34\u2506\u6253\u76f9\u2506\u52a8\u6f2b",
       "type": 3,
       "api": "csp_DaDun",
       "searchable": 1,
@@ -782,7 +782,7 @@
     },
     {
       "key": "XingHui",
-      "name": "🌠┆星绘┆动漫",
+      "name": "\ud83c\udf20\u2506\u661f\u7ed8\u2506\u52a8\u6f2b",
       "type": 3,
       "api": "csp_XingHui",
       "searchable": 1,
@@ -793,7 +793,7 @@
     },
     {
       "key": "FanShu",
-      "name": "🍠┆番薯┆动漫",
+      "name": "\ud83c\udf60\u2506\u756a\u85af\u2506\u52a8\u6f2b",
       "type": 3,
       "api": "csp_FanShu",
       "searchable": 1,
@@ -803,7 +803,7 @@
     },
     {
       "key": "XgAnime",
-      "name": "🍉┆西瓜┆动漫",
+      "name": "\ud83c\udf49\u2506\u897f\u74dc\u2506\u52a8\u6f2b",
       "type": 3,
       "api": "csp_XgAnime",
       "searchable": 1,
@@ -812,7 +812,7 @@
     },
     {
       "key": "Manbo",
-      "name": "🕺┆曼波┆动漫",
+      "name": "\ud83d\udd7a\u2506\u66fc\u6ce2\u2506\u52a8\u6f2b",
       "type": 3,
       "api": "csp_AppGet",
       "searchable": 1,
@@ -822,7 +822,7 @@
     },
     {
       "key": "Gugu",
-      "name": "🐤┆咕咕┆动漫",
+      "name": "\ud83d\udc24\u2506\u5495\u5495\u2506\u52a8\u6f2b",
       "type": 3,
       "api": "csp_AppGet",
       "searchable": 1,
@@ -832,7 +832,7 @@
     },
     {
       "key": "Jianpian",
-      "name": "🧲┆荐片┆磁力",
+      "name": "\ud83e\uddf2\u2506\u8350\u7247\u2506\u78c1\u529b",
       "type": 3,
       "api": "csp_Jianpian",
       "searchable": 1,
@@ -840,7 +840,7 @@
     },
     {
       "key": "Xb6v",
-      "name": "🔋┆6V┆磁力",
+      "name": "\ud83d\udd0b\u25066V\u2506\u78c1\u529b",
       "type": 3,
       "api": "csp_Xb6v",
       "searchable": 1,
@@ -848,7 +848,7 @@
     },
     {
       "key": "JSo",
-      "name": "🐾┆珈珈┆搜索",
+      "name": "\ud83d\udc3e\u2506\u73c8\u73c8\u2506\u641c\u7d22",
       "type": 3,
       "api": "csp_JSo",
       "searchable": 1,
@@ -860,7 +860,7 @@
     },
     {
       "key": "Tiu6",
-      "name": "🍭┆Tiu6┆搜索",
+      "name": "\ud83c\udf6d\u2506Tiu6\u2506\u641c\u7d22",
       "type": 3,
       "api": "csp_Tiu6",
       "searchable": 1,
@@ -873,7 +873,7 @@
     },
     {
       "key": "Buguyy",
-      "name": "🐦┆布谷┆音乐",
+      "name": "\ud83d\udc26\u2506\u5e03\u8c37\u2506\u97f3\u4e50",
       "type": 3,
       "api": "csp_Buguyy",
       "searchable": 1,
@@ -882,7 +882,7 @@
     },
     {
       "key": "ChuXin",
-      "name": "💕┆初心┆音乐",
+      "name": "\ud83d\udc95\u2506\u521d\u5fc3\u2506\u97f3\u4e50",
       "type": 3,
       "api": "csp_ChuXin",
       "searchable": 1,
@@ -891,7 +891,7 @@
     },
     {
       "key": "aiting",
-      "name": "🎧┆爱听┆音乐",
+      "name": "\ud83c\udfa7\u2506\u7231\u542c\u2506\u97f3\u4e50",
       "type": 3,
       "api": "csp_AiTingMusic",
       "searchable": 1,
@@ -900,24 +900,24 @@
     },
     {
       "key": "Music24bit",
-      "name": "🎼┆无损┆音乐",
+      "name": "\ud83c\udfbc\u2506\u65e0\u635f\u2506\u97f3\u4e50",
       "type": 3,
       "api": "csp_Music24bit",
       "searchable": 1,
       "changeable": 1,
       "ext": {
         "categories": [
-          "周杰伦",
-          "林俊杰",
-          "陈奕迅",
-          "邓紫棋",
-          "薛之谦"
+          "\u5468\u6770\u4f26",
+          "\u6797\u4fca\u6770",
+          "\u9648\u5955\u8fc5",
+          "\u9093\u7d2b\u68cb",
+          "\u859b\u4e4b\u8c26"
         ]
       }
     },
     {
       "key": "TuXiaoBei",
-      "name": "🐰┆小兔┆少儿",
+      "name": "\ud83d\udc30\u2506\u5c0f\u5154\u2506\u5c11\u513f",
       "type": 3,
       "api": "csp_TuXiaoBei",
       "searchable": 1,
@@ -926,7 +926,7 @@
     },
     {
       "key": "BeiLeHu",
-      "name": "🐯┆小虎┆少儿",
+      "name": "\ud83d\udc2f\u2506\u5c0f\u864e\u2506\u5c11\u513f",
       "type": 3,
       "api": "csp_BeiLeHu",
       "searchable": 0,
@@ -934,8 +934,8 @@
       "filterable": 0
     },
     {
-      "key": "少儿教育",
-      "name": "🧒┆少儿┆教育",
+      "key": "\u5c11\u513f\u6559\u80b2",
+      "name": "\ud83e\uddd2\u2506\u5c11\u513f\u2506\u6559\u80b2",
       "type": 3,
       "api": "csp_Bili",
       "style": {
@@ -950,8 +950,8 @@
       }
     },
     {
-      "key": "小学课堂",
-      "name": "📚┆小学┆课堂",
+      "key": "\u5c0f\u5b66\u8bfe\u5802",
+      "name": "\ud83d\udcda\u2506\u5c0f\u5b66\u2506\u8bfe\u5802",
       "type": 3,
       "api": "csp_Bili",
       "style": {
@@ -966,8 +966,8 @@
       }
     },
     {
-      "key": "初中课堂",
-      "name": "📐┆初中┆课堂",
+      "key": "\u521d\u4e2d\u8bfe\u5802",
+      "name": "\ud83d\udcd0\u2506\u521d\u4e2d\u2506\u8bfe\u5802",
       "type": 3,
       "api": "csp_Bili",
       "style": {
@@ -982,8 +982,8 @@
       }
     },
     {
-      "key": "高中教育",
-      "name": "🎓┆高中┆课堂",
+      "key": "\u9ad8\u4e2d\u6559\u80b2",
+      "name": "\ud83c\udf93\u2506\u9ad8\u4e2d\u2506\u8bfe\u5802",
       "type": 3,
       "api": "csp_Bili",
       "style": {
@@ -999,7 +999,7 @@
     },
     {
       "key": "BiliHeji",
-      "name": "🎉┆笔璃┆合集",
+      "name": "\ud83c\udf89\u2506\u7b14\u7483\u2506\u5408\u96c6",
       "type": 3,
       "api": "csp_Bili",
       "searchable": 1,
@@ -1014,7 +1014,7 @@
       }
     },
     {
-      "name": "🎉┆笔璃┆歌曲",
+      "name": "\ud83c\udf89\u2506\u7b14\u7483\u2506\u6b4c\u66f2",
       "key": "BiliGequ",
       "type": 3,
       "api": "csp_Bili",
@@ -1031,7 +1031,7 @@
     },
     {
       "key": "Kanqiu",
-      "name": "⚽┆看球┆体育",
+      "name": "\u26bd\u2506\u770b\u7403\u2506\u4f53\u80b2",
       "type": 3,
       "api": "csp_Kanqiu",
       "searchable": 0,
@@ -1044,7 +1044,7 @@
     },
     {
       "key": "Sir88",
-      "name": "🏟️┆超全┆体育",
+      "name": "\ud83c\udfdf\ufe0f\u2506\u8d85\u5168\u2506\u4f53\u80b2",
       "type": 3,
       "api": "csp_Sir88",
       "searchable": 0,
@@ -1056,7 +1056,7 @@
     },
     {
       "key": "QiutongTY",
-      "name": "🏀┆球通┆体育",
+      "name": "\ud83c\udfc0\u2506\u7403\u901a\u2506\u4f53\u80b2",
       "type": 3,
       "api": "csp_QiutongTY",
       "searchable": 0,
@@ -1065,7 +1065,7 @@
     },
     {
       "key": "GuaziTY",
-      "name": "🥜┆瓜子┆体育",
+      "name": "\ud83e\udd5c\u2506\u74dc\u5b50\u2506\u4f53\u80b2",
       "type": 3,
       "api": "csp_GuaziTY",
       "searchable": 0,
@@ -1074,7 +1074,7 @@
     },
     {
       "key": "919TY",
-      "name": "🏅┆919┆体育",
+      "name": "\ud83c\udfc5\u2506919\u2506\u4f53\u80b2",
       "type": 3,
       "api": "csp_C919TY",
       "searchable": 0,
@@ -1083,7 +1083,7 @@
     },
     {
       "key": "TingBook",
-      "name": "📻┆六月┆有声",
+      "name": "\ud83d\udcfb\u2506\u516d\u6708\u2506\u6709\u58f0",
       "type": 3,
       "api": "csp_TingBook",
       "searchable": 1,
@@ -1095,7 +1095,7 @@
     },
     {
       "key": "TingBookJinXia",
-      "name": "🎙️┆堇夏┆有声",
+      "name": "\ud83c\udf99\ufe0f\u2506\u5807\u590f\u2506\u6709\u58f0",
       "type": 3,
       "api": "csp_TingBookJinXia",
       "searchable": 1,
@@ -1108,7 +1108,7 @@
     },
     {
       "key": "TingYou",
-      "name": "🎧┆听友┆有声",
+      "name": "\ud83c\udfa7\u2506\u542c\u53cb\u2506\u6709\u58f0",
       "type": 3,
       "api": "csp_TingYou",
       "searchable": 1,
@@ -1119,7 +1119,7 @@
     },
     {
       "key": "Market",
-      "name": "🛒┆网盘┆市场",
+      "name": "\ud83d\uded2\u2506\u7f51\u76d8\u2506\u5e02\u573a",
       "type": 3,
       "api": "csp_Market",
       "searchable": 0,
@@ -1130,19 +1130,19 @@
       "ext": {
         "categories": [
           {
-            "name": "潇洒资源一",
+            "name": "\u6f47\u6d12\u8d44\u6e90\u4e00",
             "url": "https://pan.quark.cn/s/969cc97687d3"
           },
           {
-            "name": "潇洒资源二",
+            "name": "\u6f47\u6d12\u8d44\u6e90\u4e8c",
             "url": "https://drive.uc.cn/s/ba531661b3eb4"
           },
           {
-            "name": "奇奇更新一",
+            "name": "\u5947\u5947\u66f4\u65b0\u4e00",
             "url": "https://pan.quark.cn/s/ab00f85da8ea"
           },
           {
-            "name": "奇奇更新二",
+            "name": "\u5947\u5947\u66f4\u65b0\u4e8c",
             "url": "https://drive.uc.cn/s/ef22fcbfdd934"
           }
         ]
@@ -1150,7 +1150,7 @@
     },
     {
       "key": "push_agent",
-      "name": "💌┆推送┆接收",
+      "name": "\ud83d\udc8c\u2506\u63a8\u9001\u2506\u63a5\u6536",
       "type": 3,
       "api": "csp_Push",
       "searchable": 0,
@@ -1160,7 +1160,7 @@
     },
     {
       "key": "Fishdrive",
-      "name": "🐠┆摸鱼┆媒体库",
+      "name": "\ud83d\udc20\u2506\u6478\u9c7c\u2506\u5a92\u4f53\u5e93",
       "type": 3,
       "api": "csp_FishDrive",
       "indexs": 0,
@@ -1170,7 +1170,7 @@
     },
     {
       "key": "Wallpaper",
-      "name": "🖼️┆摸鱼┆壁纸库",
+      "name": "\ud83d\uddbc\ufe0f\u2506\u6478\u9c7c\u2506\u58c1\u7eb8\u5e93",
       "type": 3,
       "api": "csp_Wallpaper",
       "searchable": 0,
@@ -1185,7 +1185,7 @@
   ],
   "lives": [
     {
-      "name": "建平",
+      "name": "\u5efa\u5e73",
       "type": 0,
       "url": "https://gitee.com/jxshengjianping/tvbox-config-yd/raw/master/assets/sjpzbywl.txt",
       "epg": "https://epg.erw.cc/api/diyp/?ch={name}&date={date}",
@@ -1197,7 +1197,7 @@
   "flags": [],
   "ijk": [
     {
-      "group": "软解码",
+      "group": "\u8f6f\u89e3\u7801",
       "options": [
         {
           "category": 4,
@@ -1277,7 +1277,7 @@
       ]
     },
     {
-      "group": "硬解码",
+      "group": "\u786c\u89e3\u7801",
       "options": [
         {
           "category": 4,
