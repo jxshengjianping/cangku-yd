@@ -66,9 +66,9 @@
     {
       "name": "建平",
       "type": 0,
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/jxshengjianping/tvbox-config-yd/master/assets/sjpzbywl.txt",
+      "url": "https://gitee.com/jxshengjianping/tvbox-config-yd/raw/master/assets/sjpzbywl.txt",
       "epg": "https://epg.erw.cc/api/diyp/?ch={name}&date={date}",
-      "logo": "https://gh-proxy.com/https://raw.githubusercontent.com/jxshengjianping/tvbox-config-yd/master/assets/icons/{name}.png",
+      "logo": "https://gitee.com/jxshengjianping/tvbox-config-yd/raw/master/assets/icons/{name}.png",
       "timeout": 5
     }
   ],
@@ -789,6 +789,6 @@
       "type": 3
     }
   ],
-  "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/jxshengjianping/tvbox-config-yd/master/spider/feimao_jar_5385def0.jar;md5;5385def0705ac4c16cb7b5d4ea5b28ac",
+  "spider": "https://gitee.com/jxshengjianping/tvbox-config-yd/raw/master/spider/feimao_jar_5385def0.jar;md5;5385def0705ac4c16cb7b5d4ea5b28ac",
   "wallpaper": "https://深色壁纸.xxooo.cf/"
 }

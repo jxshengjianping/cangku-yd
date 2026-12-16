@@ -1,12 +1,12 @@
 {
-  "spider": "https://gh-proxy.com/https://raw.githubusercontent.com/jxshengjianping/tvbox-config-yd/master/spider/junge_jar_3424fd7d.jar;md5;3424fd7d434e4fd8da89203ac54b0540",
+  "spider": "https://gitee.com/jxshengjianping/tvbox-config-yd/raw/master/spider/junge_jar_3424fd7d.jar;md5;3424fd7d434e4fd8da89203ac54b0540",
   "lives": [
     {
       "name": "建平",
       "type": 0,
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/jxshengjianping/tvbox-config-yd/master/assets/sjpzbywl.txt",
+      "url": "https://gitee.com/jxshengjianping/tvbox-config-yd/raw/master/assets/sjpzbywl.txt",
       "epg": "https://epg.erw.cc/api/diyp/?ch={name}&date={date}",
-      "logo": "https://gh-proxy.com/https://raw.githubusercontent.com/jxshengjianping/tvbox-config-yd/master/assets/icons/{name}.png",
+      "logo": "https://gitee.com/jxshengjianping/tvbox-config-yd/raw/master/assets/icons/{name}.png",
       "timeout": 5
     }
   ],
