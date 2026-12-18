@@ -1,43 +1,43 @@
 {
-    "spider": "https://s1.tuoguanyun.cn/autoupload/g1b6f/20261217/Vbtv/0X0/12171753.png;md5;443ed322062ff4945c34de48a5b16c35",
-    "wallpaper": "http://127.0.0.1:9978/proxy?do=wallpaper",
+    "蜘蛛": "https://s1.tuoguanyun.cn/autoupload/g1b6f/20261217/Vbtv/0X0/12171753.png;md5;443ed322062ff4945c34de48a5b16c35",
+    "壁纸": "http://127.0.0.1:9978/proxy?do=wallpaper",
     "logo": "https://pic7.fukit.cn/autoupload/gE6Y0Af2tjXBCNig6CtNDI12_FRYNb81z6UPhMWD8iI/20251224/dJkT/1080X1080/logo.jpg/webp",
-    "danmaku": "http://127.0.0.1:9978/proxy?do=danmaku&name={name}&episode={episode}",
-    "sites": [
+    "弹幕": "http://127.0.0.1:9978/proxy?do=danmaku&name={name}&episode={episode}",
+    "网站": [
         {
             "key": "豆瓣",
-            "name": "豆瓣 • 首页",
-            "type": 3,
+            "名称": "豆瓣 • 首页",
+            "类型": 3,
             "api": "csp_Douban",
-            "searchable": 0
+            "可搜索的": 0
         },
         {
             "key": "配置中心",
-            "name": "配置 • 中心",
-            "type": 3,
+            "名称": "配置 • 中心",
+            "类型": 3,
             "api": "csp_Config",
-            "searchable": 0,
-            "changeable": 0,
+            "可搜索的": 0,
+            "可更改": 0,
             "indexs": 0,
             "style": {
-                "type": "rect",
-                "ratio": 1.618
+                "类型": "矩形",
+                "比例": 1.618
             }
         },
         {
             "key": "本地",
-            "name": "本地 • 视频",
-            "type": 3,
+            "名称": "本地 • 视频",
+            "类型": 3,
             "api": "csp_LocalFile"
         },
         {
             "key": "热播影视",
-            "name": "热播 • APP",
-            "type": 3,
+            "名称": "热播 • APP",
+            "类型": 3,
             "api": "csp_AppRJ",
-            "searchable": 1,
-            "quickSearch": 1,
-            "filterable": 0,
+            "可搜索的": 1,
+            "快速搜索": 1,
+            "可筛选": 0,
             "ext": {
                 "url": "http://v.rbotv.cn"
             }
@@ -1403,7 +1403,7 @@
     ],
     "lives": [
    {
-      "name":"建平",
+      "name":"建平 移动",
       "type":0,
       "url":"https://gh-proxy.com/https://raw.githubusercontent.com/jxshengjianping/cangku-yd/master/assets/sjpzbywl.txt",
       "epg":"https://epg.erw.cc/api/diyp/?ch={name}&date={date}",
