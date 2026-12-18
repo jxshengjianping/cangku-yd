@@ -1,67 +1,67 @@
 {
-    "蜘蛛": "https://qiniu.gongxueyun.com/upload/7297901/2026-12-15/avatar/703573052_5_1797318798742.jar;md5;322eb74e7c0bb9d768e690f13ece6af1",
+    "spider": "https://qiniu.gongxueyun.com/upload/7297901/2026-12-15/avatar/703573052_5_1797318798742.jar;md5;322eb74e7c0bb9d768e690f13ece6af1",
     "logo": "https://modelscope-resouces.oss-cn-zhangjiakou.aliyuncs.com/avatar%2Ff5309172-1af6-4c4f-a1c5-a4773a1cc718.gif",
-    "壁纸": "http://127.0.0.1:9978/proxy?do=wallpaper",
-    "弹幕": "http://127.0.0.1:5266/danmu/webhtv?name={name}&episode={episode}",
-    "网站": [
+    "wallpaper": "http://127.0.0.1:9978/proxy?do=wallpaper",
+    "danmaku": "http://127.0.0.1:5266/danmu/webhtv?name={name}&episode={episode}",
+    "sites": [
         {
-            "key": "豆瓣",
-            "名称": "🌕️┆片单┆精选",
-            "类型": 3,
+            "key": "Douban",
+            "name": "🌕️┆片单┆精选",
+            "type": 3,
             "api": "csp_PianDan",
-            "可搜索的": 1,
-            "索引": 1,
-            "快速搜索": 1,
-            "可筛选": 1,
+            "searchable": 1,
+            "indexs": 1,
+            "quickSearch": 1,
+            "filterable": 1,
             "ext": {
                 "home": {
-                    "豆瓣": "https://tc-new.z.wiki/autoupload/k2fxc/20260918/r68R/douban.json",
+                    "douban": "https://tc-new.z.wiki/autoupload/k2fxc/20260918/r68R/douban.json",
                     "tmdb": "https://tc-new.z.wiki/autoupload/k2fxc/20260918/yAKC/tmdb.json"
                 }
             }
         },
         {
             "key": "YGP",
-            "名称": "🔔┆新片┆预告",
-            "类型": 3,
+            "name": "🔔┆新片┆预告",
+            "type": 3,
             "api": "csp_YGP",
-            "可搜索的": 1,
-            "快速搜索": 1,
-            "可筛选": 1
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1
         },
         {
             "key": "FishConfig",
-            "名称": "🍼┆设置┆中心",
-            "类型": 3,
+            "name": "🍼┆设置┆中心",
+            "type": 3,
             "api": "csp_FishConfig"
         },
         {
             "key": "Local",
-            "名称": "📁┆文件┆浏览",
-            "类型": 3,
+            "name": "📁┆文件┆浏览",
+            "type": 3,
             "api": "csp_Local",
-            "可搜索的": 0,
-            "可更改": 0,
+            "searchable": 0,
+            "changeable": 0,
             "indexs": 0,
             "style": {
-                "类型": "列表"
+                "type": "list"
             },
             "ext": "https://tc-new.z.wiki/autoupload/k2fxc/20260918/VbeD/share.json"
         },
         {
             "key": "ALLLive",
             "name": "🌟┆星河┆共影",
-            "类型": 3,
+            "type": 3,
             "api": "csp_ALLLive",
-            "可搜索": 1
+            "searchable": 1
         },
         {
             "key": "bili",
-            "名称": "🎨┆笔触┆琉璃",
-            "类型": 3,
+            "name": "🎨┆笔触┆琉璃",
+            "type": 3,
             "api": "csp_Bili",
-            "可搜索的": 1,
-            "快速搜索": 1,
+            "searchable": 1,
+            "quickSearch": 1,
             "ext": {
                 "cookie": ""
             }
