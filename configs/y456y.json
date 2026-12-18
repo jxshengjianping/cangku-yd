@@ -1183,7 +1183,7 @@
     ],
     "lives": [
    {
-      "name":"建平",
+      "name":"建平 移动",
       "type":0,
       "url":"https://gh-proxy.com/https://raw.githubusercontent.com/jxshengjianping/cangku-yd/master/assets/sjpzbywl.txt",
       "epg":"https://epg.erw.cc/api/diyp/?ch={name}&date={date}",
